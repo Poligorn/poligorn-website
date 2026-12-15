@@ -77,7 +77,7 @@ h1 { font: 600 clamp(2.4rem, 7vw, 4.75rem)/1.02 var(--font-display); letter-spac
 .status { display: inline-flex; align-items: center; gap: .6rem; margin-top: 2rem; }
 .status { position: relative; justify-self: start; padding: .6rem 1rem; border-radius: .8rem; border: 1px solid var(--rule); background: var(--hover); background: color-mix(in srgb, var(--accent) 12%, transparent); border-color: color-mix(in srgb, var(--accent) 35%, transparent); }
 .balloon { position: absolute; left: calc(100% + .75rem); bottom: calc(50% - .76rem); width: 53rem; height: 17.9rem; overflow: visible; pointer-events: none; color: var(--accent); }
-html[lang="ru"] .balloon { left: calc(100% + .75rem - 4.6rem); clip-path: inset(-1rem -1rem -1rem 4.6rem); }
+html[lang="ru"] .balloon { left: calc(100% + .75rem - 4.6rem); clip-path: inset(-10rem -6rem -2rem 4.6rem); }
 .balloon .bob { animation: none; }
 @media (prefers-reduced-motion: no-preference) { .balloon .bob { animation: bob 6s ease-in-out infinite; transform-origin: 652px 162px; } }
 @keyframes bob { 0%, 100% { transform: rotate(-5deg); } 50% { transform: rotate(5deg); } }
@@ -319,6 +319,7 @@ html[lang="ru"] .balloon { left: calc(100% + .75rem - 4.6rem); clip-path: inset(
       </div>
        <p class="mono status"><span data-l="ru">Открыт к предложениям</span><span data-l="en">Open to work</span><svg class="balloon" viewBox="-276 0 976 330" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <path d="M652 162 C 648 184 666 204 654 226 C 648 238 628 238 630 252 C 634 268 660 264 656 250 C 652 238 626 246 620 264 C 614 282 596 298 566 306 C 530 316 500 308 468 316 C 446 322 432 316 426 306 C 420 294 440 290 442 304 C 444 318 420 330 392 324 C 360 318 330 322 300 326 C 276 330 262 322 258 312 C 254 298 276 296 276 310 C 276 324 250 328 226 322 C 180 312 120 324 70 318 C 40 314 24 320 4 316 C -40 312 -120 322 -180 318 C -220 315 -250 318 -276 316"/>
+        <g transform="translate(652 162) scale(1.5) translate(-652 -162)">
         <g class="bob">
           <path d="M652 14 C 694 14 708 54 698 86 C 692 106 676 116 668 124 L 636 124 C 628 116 612 106 606 86 C 596 54 610 14 652 14 Z" fill="currentColor" fill-opacity=".14"/>
           <path d="M652 14 C 636 46 634 92 638 124" stroke-width="2"/>
@@ -327,6 +328,7 @@ html[lang="ru"] .balloon { left: calc(100% + .75rem - 4.6rem); clip-path: inset(
           <path d="M608 92 C 630 98 674 98 696 92" stroke-width="2" opacity=".6"/>
           <path d="M638 124 L646 148 M666 124 L658 148" stroke-width="1.8"/>
           <path d="M643 148 L661 148 L658 162 L646 162 Z" fill="currentColor" fill-opacity=".4"/>
+        </g>
         </g>
       </svg></p>
       <div class="heroX">
