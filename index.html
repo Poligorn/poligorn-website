@@ -284,9 +284,16 @@ html[lang="ru"] .balloon { left: calc(100% + .75rem - 4.6rem); clip-path: inset(
 .pbtn-main:hover { background: var(--accent); filter: brightness(1.08); border-color: var(--accent); }
 .pbtn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 @media (max-width: 34rem) { .intro > .photo { grid-row: 1 / span 3; } .heroX { grid-column: 1 / -1; } }
-.intro > .mono:first-of-type { grid-row: 1; } .intro > .who { grid-row: 2; } .intro > .lede { grid-row: 3; } .intro > .heroX { grid-row: 4; }
+.intro > .mono:first-of-type { grid-row: 1; } .intro > .who { grid-row: 2; }  .intro > .heroX { grid-row: 4; }
 .intro > .status { grid-column: 1; grid-row: 5; margin-top: 1rem; }
 @media (max-width: 34rem) { .intro > .photo { grid-row: 1 / span 3; } }
+.intro { align-content: start; }
+.intro > .heroX { margin-top: 1.25rem; align-self: start; }
+.intro { grid-template-rows: auto auto 0 auto 1fr auto; }
+.intro > .photo { grid-row: 1 / span 5; }
+.intro > .status { grid-row: 6; }
+@media (max-width: 34rem) { .intro > .photo { grid-row: 1 / span 3; } }
+.facts { max-width: 34rem; }
 </style>
 </head>
 <body>
@@ -308,11 +315,7 @@ html[lang="ru"] .balloon { left: calc(100% + .75rem - 4.6rem); clip-path: inset(
       <div class="who">
         <h1><span data-l="ru">Егор Скуратов</span><span data-l="en">Egor Skuratov</span></h1>
       </div>
-      <p class="lede">
-        <span data-l="ru">Проектирую <strong>системы, миры и истории</strong>, <mark class="hl">которые живут внутри игр</mark>. Здесь собраны мои личные проекты: от сервера с игроками до <mark class="hl">игры с собственной механикой и сюжетом</mark>.</span>
-        <span data-l="en">I design the <strong>systems, worlds and stories</strong> <mark class="hl">that live inside games</mark>. This page collects my personal projects, from a live server with real players to <mark class="hl">a game with its own mechanics and plot</mark>.</span>
-      </p>
-      <p class="mono status"><span data-l="ru">Открыт к предложениям</span><span data-l="en">Open to work</span><svg class="balloon" viewBox="-276 0 976 330" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+       <p class="mono status"><span data-l="ru">Открыт к предложениям</span><span data-l="en">Open to work</span><svg class="balloon" viewBox="-276 0 976 330" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <path d="M652 162 C 648 184 666 204 654 226 C 648 238 628 238 630 252 C 634 268 660 264 656 250 C 652 238 626 246 620 264 C 614 282 596 298 566 306 C 530 316 500 308 468 316 C 446 322 432 316 426 306 C 420 294 440 290 442 304 C 444 318 420 330 392 324 C 360 318 330 322 300 326 C 276 330 262 322 258 312 C 254 298 276 296 276 310 C 276 324 250 328 226 322 C 180 312 120 324 70 318 C 40 314 24 320 4 316 C -40 312 -120 322 -180 318 C -220 315 -250 318 -276 316"/>
         <g class="bob">
           <path d="M652 14 C 694 14 708 54 698 86 C 692 106 676 116 668 124 L 636 124 C 628 116 612 106 606 86 C 596 54 610 14 652 14 Z" fill="currentColor" fill-opacity=".14"/>
